@@ -1,4 +1,4 @@
-const DEFAULT_API_BASE = "http://localhost:5000";
+const DEFAULT_API_BASE = "https://pausepoint-api.onrender.com";
 const RETRY_ALARM_NAME = "pausepoint-flush-queue";
 
 // ------------------------------

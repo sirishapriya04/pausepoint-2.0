@@ -1,4 +1,4 @@
-const DASHBOARD_URL = "http://localhost:5173";
+const DASHBOARD_URL = "https://pausepoint-2-0.vercel.app";
 
 const loginForm = document.getElementById("loginForm");
 const loginSection = document.getElementById("loginSection");
