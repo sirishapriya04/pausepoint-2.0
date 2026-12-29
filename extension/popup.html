@@ -8,7 +8,9 @@
 <body>
   <div class="container">
     <header class="brand">
-      <div class="logo-box">▶</div>
+      <div class="logo-box">
+        <img src="icons/icon48.png" alt="PausePoint logo" class="logo-img">
+      </div>
       <div>
         <h1>PausePoint <span>2.0</span></h1>
         <p class="subtitle">Track only the study videos you choose.</p>
@@ -79,11 +81,16 @@
       <div class="settings-body">
         <label for="apiUrlInput">API Server URL</label>
         <div class="row">
-          <input type="url" id="apiUrlInput" placeholder="http://localhost:5000">
+          <input type="url" id="apiUrlInput" placeholder="https://pausepoint-api.onrender.com">
           <button id="saveApiUrlBtn" type="button" class="btn-small">Save</button>
         </div>
       </div>
     </details>
+
+    <footer class="popup-footer">
+      <a href="https://pausepoint-2-0.vercel.app/privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+      <span>v2.0.0</span>
+    </footer>
   </div>
 
   <script src="popup.js"></script>

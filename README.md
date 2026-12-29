@@ -3,6 +3,12 @@
 > **Your learning journey, uninterrupted.**  
 > A full-stack MERN + Chrome Extension (Manifest V3) platform that tracks and resumes **only the YouTube study videos you explicitly select** — with exact timestamp sync across devices, playlists, watch history, bookmarks, learning goals, and analytics.
 
+### Live Demo
+- **Web App (Vercel):** https://pausepoint-2-0.vercel.app
+- **API Health (Render):** https://pausepoint-api.onrender.com/api/health
+- **Privacy Policy:** https://pausepoint-2-0.vercel.app/privacy.html
+- **Chrome Extension (v2.0.0):** Download `pausepoint-extension-v2.0.0.zip` from the [GitHub Releases](https://github.com/sirishapriya04/pausepoint-2.0/releases) page
+
 ---
 
 ## Key Features
@@ -101,11 +107,14 @@ cp .env.example .env
 npm run dev
 ```
 
-### 3. Chrome Extension (`extension/`)
-1. Open `chrome://extensions/` in Chrome.
-2. Enable **Developer mode** (top-right).
-3. Click **Load unpacked** and select the `extension/` folder.
-4. Log in on `http://localhost:5173` — the extension syncs your session automatically!
+### 3. Install the Chrome Extension (v2.0.0 — Free)
+1. Download **`pausepoint-extension-v2.0.0.zip`** from [GitHub Releases](https://github.com/sirishapriya04/pausepoint-2.0/releases) and extract it to a folder *(or use the `extension/` folder from this repo)*.
+2. Open **`chrome://extensions/`** in Chrome (also works in Edge/Brave).
+3. Turn on **Developer mode** (top-right toggle).
+4. Click **Load unpacked** and select the extracted folder (the one containing `manifest.json`).
+5. Log in at https://pausepoint-2-0.vercel.app — the extension syncs your session automatically and connects to the live backend!
+
+> *(Tip: For local development against `http://localhost:5000`, open the extension popup → **Backend Settings** → enter `http://localhost:5000` and click **Save**.)*
 
 ---
 
